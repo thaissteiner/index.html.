@@ -1,0 +1,35 @@
+function verificarDireitoDeDirigir() {
+    const idade = parseInt(prompt("Qual a sua idade?"));
+    const temCarteira = prompt("Você tem carteira de motorista? (sim/não)").toLowerCase();
+
+    if (isNaN(idade) || idade < 0) {
+        alert("Por favor, insira uma idade válida.");
+        return;
+    }
+
+    if (temCarteira !== "sim" && temCarteira !== "não") {
+        alert("Por favor, responda com 'sim' ou 'não'.");
+        return;
+    }
+
+    if (idade >= 18) {
+        if (temCarteira === "sim") {
+            alert("Você pode dirigir.");
+        } else {
+            alert("Você é maior de idade, mas precisa de uma carteira de motorista para dirigir.");
+        }
+    } else {
+        alert("Você é menor de idade e não pode dirigir.");
+    }
+}
+
+verificarDireitoDeDirigir();
+
+
+
+
+
+
+
+
+
